@@ -1,0 +1,6 @@
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  rules:
+    # You can add custom lint rules here
+    - prefer_const_constructors
